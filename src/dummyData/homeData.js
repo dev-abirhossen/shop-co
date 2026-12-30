@@ -15,3 +15,5 @@ export const homeData =[
         url:"/shop"
     },
 ]
+
+
