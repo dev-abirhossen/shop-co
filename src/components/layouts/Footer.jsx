@@ -1,14 +1,14 @@
-
+'use client'
 import Container from '@/src/common/Container'
 import React from 'react'
 import Paragraph from '../utils/Paragraph'
 import PrimaryBtn from '../utils/PrimaryBtn'
 import { footerContactData, pagesData } from '@/src/dummyData/footerData'
 import Link from 'next/link'
+import Year from '../helpers/Year'
 
 const Footer = () => {
   const footerHeadclass = `font-sen font-bold text-white text-xl leading-[150%]`
-  const year = new Date().getFullYear();
   return (
     <footer className='bg-black pt-20 pb-10 '>
       <Container>
@@ -56,7 +56,7 @@ const Footer = () => {
           </div>
         </div>
         <div className='text-center pt-6 border-t border-t-gray2'>
-          <span className='font-nonito font-semibold text-xl text-gray2 leading-7.5'>{year} Adkoy Designs. All rights reserved.</span>
+          <span className='font-nonito font-semibold text-xl text-gray2 leading-7.5'> <Year/> Adkoy Designs. All rights reserved.</span>
         </div>
       </Container>
     </footer>
